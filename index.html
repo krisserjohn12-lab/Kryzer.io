@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krisser John | Academic Portfolio</title>
+<meta name="description" content="Academic portfolio of Krisser John, 1st year BSIT student learning Java.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Krisser John</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#journey">Journey</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="hello">Hi, I'm</p>
+    <h1>Krisser John</h1>
+    <p class="lead">First-year BSIT student building a solid foundation in Java, one method at a time.</p>
+    <div class="cta"><a class="btn primary" href="#activities">View my activities</a><a class="btn" href="https://github.com/krisserjohn12-lab" target="_blank" rel="noopener">GitHub profile</a></div>
+  </div>
+  <div class="code-win" aria-label="Animated Java snippet">
+    <div class="bar"><i></i><i></i><i></i><span>Portfolio.java</span></div>
+    <pre><code id="code"></code><span class="caret"></span></pre>
+    <div class="out" id="out"></div>
+  </div>
+  <svg class="wave" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q300 0 600 60 T1200 60 T1800 60 T2400 60 V120 H0Z" fill="#fff"/></svg>
+</section>
+
+<section id="about" class="sec">
+  <h2>About me</h2>
+  <div class="about">
+    <p>I'm a Bachelor of Science in Information Technology student. This portfolio collects my Java coursework so far: methods, arrays, multi-dimensional arrays and recursion, with the lab work behind each topic.</p>
+    <ul class="stats">
+      <li><b data-n="13">0</b><span>activities completed</span></li>
+      <li><b data-n="4">0</b><span>topics covered</span></li>
+      <li><b data-n="1">0</b><span>midterm lab</span></li>
+    </ul>
+  </div>
+  <div class="chips"><span>Java</span><span>Methods</span><span>Arrays</span><span>2D arrays</span><span>3D arrays</span><span>Loops</span><span>Recursion</span><span>IntelliJ IDEA</span><span>Git &amp; GitHub</span></div>
+</section>
+
+<section id="journey" class="sec alt">
+  <h2>Learning journey</h2>
+  <ol class="path">
+    <li><h3>Methods</h3><p>Parameters, return values, void methods and the four method types.</p></li>
+    <li><h3>1D arrays</h3><p>Traversal, totals, finding the max and its position.</p></li>
+    <li><h3>2D arrays</h3><p>Nested loops, row and column sums, matrix addition.</p></li>
+    <li><h3>3D arrays</h3><p>Sections, students and subjects in one structure.</p></li>
+    <li><h3>Recursion</h3><p>Base case, recursive case and tracing the call stack.</p></li>
+  </ol>
+</section>
+
+<section id="activities" class="sec">
+  <h2>Activities</h2>
+  <p class="sub">Source code lives in the <a href="activities/">activities folder</a> and in my <a href="https://github.com/krisserjohn12-lab/Java-Labs-Activity-PROG2" target="_blank" rel="noopener">Java Labs repository</a>.</p>
+  <div class="filters" role="group" aria-label="Filter activities"></div>
+  <div class="grid" id="grid"></div>
+</section>
+</main>
+
+<footer id="contact" class="foot">
+  <h2>Let's connect</h2>
+  <p>Find my code and updates on GitHub.</p>
+  <a class="btn primary" href="https://github.com/krisserjohn12-lab" target="_blank" rel="noopener">github.com/krisserjohn12-lab</a>
+  <small>&copy; <span id="yr"></span> Krisser John</small>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
