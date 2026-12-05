@@ -1,10 +1,6 @@
-const acts=[
-["2-Dimensional Arrays","Aisle Totals, Crop Yield, Station Temperatures and Combined Sales: nested loops, row and column sums.","arrays-2d"],
-["3-Dimensional Arrays","Midterm Lab: a student grade system for 2 sections, 3 students and 3 subjects, with student and section averages.","arrays-3d"],
-["Methods","Grade computation, savings planner and supply calculators using parameters and return values.","methods"],
-["Recursion","Practice with base cases and recursive calls, such as factorial and sum.","recursion"]];
+const acts=[["2-Dimensional Arrays","arrays-2d"],["3-Dimensional Arrays","arrays-3d"],["Methods","methods"],["Recursion","recursion"]];
 document.getElementById("grid").innerHTML=acts.map((a,i)=>
- `<a class="card" href="activities/${a[2]}/"><span class="num">0${i+1}</span><h3>${a[0]}</h3><p>${a[1]}</p><small>Open folder &rarr;</small></a>`).join("");
+ `<a class="card" href="activities/${a[1]}/"><span class="num">0${i+1}</span><h3>${a[0]}</h3><small>Open folder &rarr;</small></a>`).join("");
 document.getElementById("yr").textContent=new Date().getFullYear();
 
 // hero: typed Java method, then its "output"
@@ -36,7 +32,7 @@ document.querySelectorAll("[data-n],.path li").forEach(e=>io.observe(e));
 
 // ocean background: waves drift on their own, slide sideways as you scroll, and the water rises toward the bottom of the page
 (function(){
-  const cols=["#BFD9FF","#9CC7FF","#6FA8F5","#4A8DEB"],ops=[.45,.4,.32,.28],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
+  const cols=["#FFD8A0","#9CC7FF","#6FA8F5","#4A8DEB"],ops=[.45,.4,.32,.28],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
   const box=document.createElement("div");box.className="ocean";box.setAttribute("aria-hidden","true");
   const ls=cols.map((c,i)=>{
     const d=document.createElement("div");d.className="wv";
