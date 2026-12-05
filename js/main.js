@@ -5,13 +5,13 @@ document.getElementById("yr").textContent=new Date().getFullYear();
 
 // hero: typed Java method, then its "output"
 const src=`<span class="k">public static</span> String whoAmI() {
-    String name = <span class="s">"Krisser John"</span>;
+    String name = <span class="s">"Krisser John Bondoc"</span>;
     String course = <span class="s">"BSIT, NU Clark"</span>;
     <span class="k">return</span> name + <span class="s">" | "</span> + course;
 }`;
 const code=document.getElementById("code"),out=document.getElementById("out");
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function finish(){out.textContent="> Krisser John | BSIT, NU Clark";out.classList.add("show")}
+function finish(){out.textContent="> Krisser John Bondoc | BSIT, NU Clark";out.classList.add("show")}
 if(still){code.innerHTML=src;finish()}else{
   let i=0;(function t(){
     if(i>=src.length)return finish();
@@ -32,7 +32,7 @@ document.querySelectorAll("[data-n],.path li").forEach(e=>io.observe(e));
 
 // ocean background: waves drift on their own, slide sideways as you scroll, and the water rises toward the bottom of the page
 (function(){
-  const cols=["#FFD8A0","#9CC7FF","#6FA8F5","#4A8DEB"],ops=[.45,.4,.32,.28],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
+  const cols=["#D9A66E","#6F8FBF","#4A6FA5","#2B4E86"],ops=[.4,.3,.28,.25],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
   const box=document.createElement("div");box.className="ocean";box.setAttribute("aria-hidden","true");
   const ls=cols.map((c,i)=>{
     const d=document.createElement("div");d.className="wv";
