@@ -68,3 +68,14 @@ h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--navy);letter-spacing:-.02em;marg
 /* scroll-driven ocean */
 .ocean{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .wv{position:absolute;left:0;right:0;bottom:0;height:38vh;background-repeat:repeat-x;background-position:0 100%;will-change:transform,background-position}
+/* personal sections */
+.mini{margin:2.5rem 0 1rem;color:var(--navy)}
+.facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.facts li{display:flex;gap:.9rem;align-items:center;background:rgba(244,248,255,.9);border:1px solid var(--sky);border-radius:14px;padding:1rem 1.2rem;transition:transform .25s,box-shadow .25s}
+.facts li:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(31,111,235,.15)}
+.facts i{font-style:normal;font-size:1.6rem}
+.info{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.info div{background:var(--white);border:1px solid var(--sky);border-top:4px solid var(--blue);border-radius:12px;padding:1rem 1.3rem}
+.info dt{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);font-weight:600}
+.info dd{margin:0;font-size:1.15rem;color:var(--navy);font-weight:600}
+.card .num{display:block;font-family:"JetBrains Mono",monospace;font-size:.85rem;color:var(--blue)}
