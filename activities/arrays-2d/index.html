@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2-Dimensional Arrays | Kryzer.io</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css"></head>
+<body>
+<header class="nav"><a class="brand" href="../../index.html">Kryzer.io</a><nav aria-label="Main"><a href="../../index.html#projects">&larr; All projects</a></nav></header>
+<header class="phead"><div class="wrap"><p class="hello">Midterm Task 1</p><h1>2-Dimensional Arrays</h1><p class="meta">ITE105 &middot; CCPROG2L &middot; Bondoc, Krisser John A.</p>
+<div class="cta"><a class="btn primary" href="ITE105_BONDOC_KRISSER_JOHN_TASK1-2D_ARRAYS.pdf" target="_blank" rel="noopener">View PDF</a><a class="btn" href="ITE105_BONDOC_KRISSER_JOHN_TASK1-2D_ARRAYS.pdf" download>Download PDF</a></div></div>
+<svg class="wave" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q300 0 600 60 T1200 60 T1800 60 T2400 60 V120 H0Z" fill="#121A2B"/></svg></header>
+<main class="wrap">
+<section class="rv"><h2>Problem statement</h2><div class="panel"><p><b>Problem 1.</b> Create a 2 dimensional array that will accept a 3x3 set of numbers, then:</p><ol><li>Declare/Create and Initialized the array</li><li>Input values in the array using scanner and nested FOR Loops</li><li>Display the array elements using printf method in java</li><li>Display the row sum, column sum and diagonal sum</li><li>Prompt the user to try another input using Do-While Loop</li><li>Format the output as shown</li><li>Provide at least 3 sample test cases to test if the program is working accordingly</li><li>Document your output following the REQUIRED pdf format (see template)</li><li>Upload (pdf, and java file) in your github repository</li></ol></div></section>
+<section class="rv"><h2>Algorithm / program description</h2><div class="panel"><p>The program uses nested for loops. Before everything, we initialize the do-while loop, then the first nested for loop focuses on getting the input, the second nested for loop focuses on fixing the positions of the input to turn it into a table. The next for loops are then created to fix the calculations of the Row Sum, Column Sum, as well as the 2 Diagonal Sums. We then end the program with the while loop that checks if the user wants to try again, if &ldquo;y&rdquo; is entered then the program repeats, if &ldquo;n&rdquo;, the program ends.</p></div></section>
+<section class="rv"><h2>Java source code</h2><div class="codebox"><div class="cbar"><span>Task1.java</span><button class="copy" type="button">Copy</button></div><pre><code>import java.util.Scanner;
+public class Task1 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        String answer;
+        //starting the do-while:
+        do {
+            int[][] numbers = new int[3][3];
+            int diagonalSum1 = 0;
+            int diagonalSum2 = 0;
+            // for the Input:
+            System.out.println(&quot;Input 9 numbers: &quot;);
+
+            for (int row = 0; row &lt; numbers.length; row++) {
+                for (int col = 0; col &lt; numbers[row].length; col++) {
+                    numbers[row][col] = input.nextInt();
+                }
+            }
+            // After Input, fixing the table:
+            System.out.println(&quot;Table Format:&quot;);
+            System.out.println();
+            System.out.println(&quot;\t&quot; + &quot;\t&quot; + &quot;\t&quot; + &quot;\t&quot; + &quot;Row Sum:&quot;);
+            for (int row = 0; row &lt; numbers.length; row++) {
+                int rowSum = 0;
+                for (int col = 0; col &lt; numbers[row].length; col++) {
+                    System.out.print(numbers[row][col] + &quot;\t&quot;);
+                    rowSum += numbers[row][col];
+                }
+                System.out.print(&quot;\t&quot; + rowSum);
+                System.out.println();
+            }
+            System.out.println(&quot;Column Sum: &quot;);
+            for (int col = 0; col &lt; numbers[0].length; col++) {
+                int colSum = 0;
+                for (int row = 0; row &lt; numbers.length; row++) {
+                    colSum = colSum + numbers[row][col];
+                }
+                System.out.print(colSum + &quot;\t&quot;);
+            }
+            for (int i = 0; i &lt; numbers.length; i++) {
+                diagonalSum1 += numbers[i][i];
+            }
+            System.out.println(&quot;\n&quot;);
+            System.out.println(&quot;Diagonal Sum 1: &quot; + diagonalSum1);
+
+            int n = numbers.length;
+            for (int i = 0; i &lt; numbers.length; i++) {
+                diagonalSum2 += numbers[i][n - 1 - i];
+            }
+            System.out.println(&quot;Diagonal Sum 2: &quot; + diagonalSum2);
+            System.out.print(&quot;Try again? (y or n): &quot;);
+            input.nextLine();
+            answer = input.nextLine();
+            // Starting the condition:
+        } while (answer.equalsIgnoreCase(&quot;y&quot;));
+        System.out.println(&quot;Program ended!&quot;);
+        input.close();
+    }
+}</code></pre></div></section>
+<section class="rv"><h2>Program output</h2><div class="shots"><figure><img src="out1.png" alt="2-Dimensional Arrays Test case 1"><figcaption>Test case 1</figcaption></figure><figure><img src="out2.png" alt="2-Dimensional Arrays Test case 2"><figcaption>Test case 2</figcaption></figure></div></section>
+<section class="rv"><h2>Reflection</h2><blockquote class="panel refl">We&rsquo;ve actually already learned about 2D Arrays during our 1st term so this project did not take me too long, but I still had a lot of failures with it. I understood the syntax but the main problem I had was not knowing where I should put a certain code, or not knowing what for loop I should put a certain code in because there is a lot of loops that can be tricky. Overall, I learned to keep an eye on things and this taught me to understand the loops so I can understand where to put the code next time.</blockquote></section>
+<nav class="pager" aria-label="Projects"><span></span><a href="../arrays-3d/">3-Dimensional Arrays &rarr;</a></nav>
+</main>
+<footer class="foot"><small>&copy; <span id="yr"></span> Krisser John Bondoc</small></footer>
+<script src="../../js/ocean.js"></script><script src="../../js/page.js"></script>
+</body></html>
