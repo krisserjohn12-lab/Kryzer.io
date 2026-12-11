@@ -13,11 +13,11 @@ const code=document.getElementById("code"),out=document.getElementById("out");
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function finish(){out.textContent="> Krisser John Bondoc | BSIT, NU Clark";out.classList.add("show")}
 if(still){code.innerHTML=src;finish()}else{
-  let i=0;(function t(){
+  let i=0;setTimeout(function t(){
     if(i>=src.length)return finish();
     if(src[i]==="<"){i=src.indexOf(">",i)+1;}else i++;
     code.innerHTML=src.slice(0,i);setTimeout(t,28);
-  })();
+  },2900);
 }
 
 // count-up stats and journey path fill, triggered once visible
@@ -32,7 +32,7 @@ document.querySelectorAll("[data-n],.path li").forEach(e=>io.observe(e));
 
 // ocean background: waves drift on their own, slide sideways as you scroll, and the water rises toward the bottom of the page
 (function(){
-  const cols=["#D9A66E","#6F8FBF","#4A6FA5","#2B4E86"],ops=[.4,.3,.28,.25],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
+  const cols=["#B86E34","#27457A","#1D3A6B","#142B54"],ops=[.3,.45,.4,.35],wd=[1500,1100,1900,800],dir=[1,-1,1,-1],drift=[14,22,9,30];
   const box=document.createElement("div");box.className="ocean";box.setAttribute("aria-hidden","true");
   const ls=cols.map((c,i)=>{
     const d=document.createElement("div");d.className="wv";
@@ -54,3 +54,5 @@ document.querySelectorAll("[data-n],.path li").forEach(e=>io.observe(e));
   }
   f(t0);
 })();
+
+document.getElementById("intro").addEventListener("click",e=>e.currentTarget.classList.add("skip"));

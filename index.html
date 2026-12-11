@@ -8,13 +8,18 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="intro-in"><span class="iname">Kryzer.io</span><span class="isub">Krisser John Bondoc</span><div class="ibar"><i></i></div></div>
+  <svg class="iwave" viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 60 Q300 0 600 60 T1200 60 T1800 60 T2400 60 V120 H0Z" fill="#121A2B"/></svg>
+</div>
 <header class="nav">
   <a class="brand" href="#top">Kryzer.io</a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#diary">Diary</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
@@ -31,7 +36,7 @@
     </div>
   </div>
   <div class="portrait"><div class="print"><img src="assets/krisser.webp" alt="Krisser John Bondoc"></div></div>
-  <svg class="wave" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q300 0 600 60 T1200 60 T1800 60 T2400 60 V120 H0Z" fill="#EAE3D3"/></svg>
+  <svg class="wave" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q300 0 600 60 T1200 60 T1800 60 T2400 60 V120 H0Z" fill="#121A2B"/></svg>
 </section>
 
 <section id="about" class="sec">
@@ -40,7 +45,6 @@
     <p>I am an 18 Year old BSIT Student from NU Clark, I am passionate in leading and growing whilst continuing to help my community towards a better future, not just for myself but also for others.</p>
     <ul class="stats">
       <li><b data-n="4">0</b><span>projects</span></li>
-      <li><b data-n="1">0</b><span>midterm lab</span></li>
       <li><b data-n="18">0</b><span>years old</span></li>
     </ul>
   </div>
@@ -53,21 +57,23 @@
       <li>💻 I want to create my own Tech Company someday</li>
       <li>🍳 I want to be a Chef someday and open my own restaurant</li>
     </ul></div>
-    <div class="box"><h3>Personal information</h3><ul>
-      <li><b>Birthdate:</b> June 06, 2008</li>
-      <li><b>Birthplace:</b> Mabalacat City, Pampanga</li>
-      <li><b>Nationality:</b> Filipino</li>
-      <li><b>Dialects:</b> Tagalog &amp; English</li>
-      <li><b>Status:</b> Single</li>
-    </ul></div>
-    <div class="box"><h3>Education</h3><ul>
+        <div class="box"><h3>Education</h3><ul>
       <li><b>Senior High School</b><br>National University - Clark<br>2024-2026 (With Honors)</li>
       <li><b>College</b><br>National University - Clark<br>2026-2029 (Ongoing)</li>
     </ul></div>
   </div>
 </section>
 
-<section id="projects" class="sec alt">
+<section id="diary" class="sec alt">
+  <h2>Random Diary</h2>
+  <article class="diary">
+    <p>Nowadays, AI has become so powerful and efficient that people can easily become overly reliant on it. I admit that I sometimes feel disheartened and discouraged from continuing because it seems like AI is always one step ahead in the things I aspire to become good at. However, I also believe that this should not be a reason to give up and surrender everything to AI.</p>
+    <p>Humanity will continue to innovate, grow, and change because that is what we were made to do. It&rsquo;s either &ldquo;adapt or be left behind.&rdquo; Therefore, I think it is important that we never forget what makes us human: the ability to feel, to live, and, most of all, the ability to love.</p>
+    <p>Instead of abandoning AI, I believe we should learn to embrace it as a tool that can help us learn more, grow further, and achieve greater things, as long as we never lose ourselves in the pursuit of technological advancement.</p>
+  </article>
+</section>
+
+<section id="projects" class="sec">
   <h2>My projects</h2>
   <div class="grid" id="grid"></div>
 </section>
